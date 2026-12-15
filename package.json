@@ -19,8 +19,8 @@
     "check": "npm run format:check && npm run check:policy && npm run check:catalog && npm run check:versions && npm run test:scripts"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
-    "prettier": "3.10.1",
+    "@types/node": "26.6.11",
+    "prettier": "3.10.2",
     "typescript": "6.0.3"
   }
 }
